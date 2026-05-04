@@ -33,15 +33,15 @@
                 <h5 class="mb-0">Hasil Manipulasi</h5>
             </div>
             <div class="card-body">
-                <!-- strtoupper() -->
+                <!-- strtoupper mengubah semua huruf jadi besar() -->
                 <p><strong>Judul Uppercase:</strong><br />
                    <?php echo strtoupper($judul); ?></p>
                 
-                <!-- strtolower() -->
+                <!-- strtolower mengubah semua huruf jadi kecil() -->
                 <p><strong>Pengarang Lowercase:</strong><br />
                    <?php echo strtolower($pengarang); ?></p>
                 
-                <!-- ucwords() -->
+                <!-- ucwords huruf pertama tiap kata jadi besar() -->
                 <p><strong>Judul Title Case:</strong><br />
                    <?php echo ucwords($judul); ?></p>
                 
@@ -49,11 +49,11 @@
                 <p><strong>Deskripsi First Capital:</strong><br />
                    <?php echo ucfirst($deskripsi); ?></p>
                 
-                <!-- strlen() -->
+                <!-- strlen menghitung jumlah karakter() -->
                 <p><strong>Panjang Judul:</strong><br />
                    <?php echo strlen($judul); ?> karakter</p>
                 
-                <!-- str_word_count() -->
+                <!-- str_word_count menghitung jumlah kata() -->
                 <p><strong>Jumlah Kata Judul:</strong><br />
                    <?php echo str_word_count($judul); ?> kata</p>
                 
@@ -69,7 +69,7 @@
                 <p><strong>Posisi kata "web":</strong><br />
                    Posisi ke-<?php echo strpos($judul, "web"); ?></p>
                 
-                <!-- trim() -->
+                <!-- trim menghapus spasi di awal dan di akhir() -->
                 <?php $judul_spasi = "  PHP Programming  "; ?>
                 <p><strong>Trim Spasi:</strong><br />
                    Sebelum: "<?php echo $judul_spasi; ?>" (panjang: <?php echo strlen($judul_spasi); ?>)<br />

@@ -38,7 +38,7 @@
 
         
         // TODO: Total setelah diskon pertama
-        $total_setelah_diskon1 = $subtotal - $diskon;
+        $total_setelah_diskon1 = $sub_total - $diskon;
 
         
         // TODO: Hitung diskon member jika member
